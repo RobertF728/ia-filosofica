@@ -1,2 +1,73 @@
-# Estrutura da interface
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA Filosófica — Sabedoria & Reflexão</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Cabeçalho -->
+        <header class="chat-header">
+            <div class="brand">
+                <!-- Logotipo SVG: Coluna Azul (I) + Vértice Dourado aberto (A) + Curva fina (?) sem ponto final -->
+                <div class="logo-avatar" title="IA Filosófica">
+                    <svg viewBox="0 0 100 100" width="38" height="38" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Curva fina do ponto de interrogação integrada (sem ponto inferior) -->
+                        <path d="M 33 27 C 33 13, 67 13, 67 30 C 67 43, 50 47, 50 58" fill="none" stroke="#E2E8F0" stroke-width="2.5" stroke-linecap="round"/>
+                        <!-- Coluna Azul-Celeste compacta (Letra I) -->
+                        <rect x="43" y="38" width="14" height="38" rx="1.5" fill="#38BDF8"/>
+                        <rect x="39" y="35" width="22" height="3.5" rx="1" fill="#0284C7"/>
+                        <rect x="39" y="75" width="22" height="3.5" rx="1" fill="#0284C7"/>
+                        <!-- Vértice Dourado aberto sem barra horizontal (Letra A) -->
+                        <path d="M 30 74 L 50 28 L 70 74" fill="none" stroke="#F59E0B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <h1>IA Filosófica</h1>
+                    <span>Sabedoria clássica para dilemas modernos</span>
+                </div>
+            </div>
+            <div class="status-badge">
+                <span class="dot"></span> Acervo Conectado
+            </div>
+        </header>
 
+        <!-- Área de Conversa -->
+        <main class="chat-messages" id="chat-messages">
+            <div class="message assistant">
+                <div class="bubble">
+                    <p>Olá. Que bom ter você aqui.</p>
+                    <p>Compartilhe comigo o que está pesando na sua mente ou no seu coração hoje. Buscarei nas reflexões de <strong>Marco Aurélio, Epicteto, Platão, Nietzsche e Maquiavel</strong> uma perspectiva para iluminar o seu caminho.</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Sugestões Rápidas -->
+        <div class="suggestions" id="suggestions">
+            <button onclick="usarSugestao('Por que sinto tanta ansiedade com coisas que não controlo?')">Ansiedade e controle</button>
+            <button onclick="usarSugestao('Estou me sentindo perdido e sem propósito ultimamente.')">Falta de propósito</button>
+            <button onclick="usarSugestao('Como lidar com a injustiça ou decepção com outras pessoas?')">Decepção com pessoas</button>
+        </div>
+
+        <!-- Campo de Envio -->
+        <form class="chat-input-area" id="chat-form">
+            <textarea 
+                id="user-input" 
+                rows="1" 
+                placeholder="Escreva sua reflexão ou angústia..." 
+                required
+            ></textarea>
+            <button type="submit" id="send-btn" title="Enviar mensagem">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
